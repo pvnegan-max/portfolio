@@ -18,7 +18,7 @@ jobs:
           test -f index.html
           test -f style.css
           test -f script.js
-
+          
       - name: Valider le HTML
         run: npx --yes html-validate index.html
 
